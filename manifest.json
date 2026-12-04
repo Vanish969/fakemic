@@ -1,0 +1,10 @@
+{
+  "name": "Fake Voice",
+  "description": "Fake mute and fake deafen",
+  "authors": [{ "name": "Cloud" }, { "name": "Vanish" }],
+  "main": "index.js",
+  "hash": "v1",
+  "vendetta": {
+    "icon": "ionicons/mic-off"
+  }
+}
